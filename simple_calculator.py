@@ -14,5 +14,6 @@ elif operation == "*":
 elif operation == "/":
     result=a/b
     print(f"the final result is:{result}")
-
+else:
+    print("sorry, invalid operation entered")
 
