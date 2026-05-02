@@ -11,5 +11,8 @@ elif operation == "-":
 elif operation == "*":
     result=a*b
     print(f"the final result is:{result}")
+elif operation == "/":
+    result=a/b
+    print(f"the final result is:{result}")
 
 
