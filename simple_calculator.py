@@ -12,8 +12,11 @@ elif operation == "*":
     result=a*b
     print(f"the final result is:{result}")
 elif operation == "/":
-    result=a/b
-    print(f"the final result is:{result}")
+    if b==0:
+        print("Error: cannot divide by zero")
+    else:
+        result=a/b
+        print(f"the final result is:{result}")
 else:
     print("sorry, invalid operation entered")
 
